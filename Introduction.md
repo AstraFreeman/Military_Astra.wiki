@@ -1,0 +1,3 @@
+# Do you want some Digital History?
+## Bacis things
+### Studies of digital history, which can be considered classic, are presented in general by the materials of conferences devoted to issues of historical research with the help of various software, similar collections continue to be published to this day, including in Ukraine. The continuation of these works are manuals or handbooks published since 90s, as well as generalizing works of groups of scientists. At the same time, the specificity of Digital history is manifested in the prevalence of scientific works in the form of articles, which are equally widespread both abroad and in Ukraine
